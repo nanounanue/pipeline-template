@@ -1,4 +1,4 @@
-FROM dpa/r:0.1
+FROM dpa/r:0.2
 
 ENV PROJECT_NAME dummy
 

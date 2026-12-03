@@ -1,4 +1,4 @@
-FROM dpa/spark-client:0.1
+FROM dpa/spark-client:0.2
 
 ENV PROJECT_NAME dummy
 

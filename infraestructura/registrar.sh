@@ -1,5 +1,5 @@
 IMAGES="base python luigi-server"
-IMAGE_VERSION="0.1"
+IMAGE_VERSION="0.2"
 DOCKER_REGISTRY="localhost:5000"
 
 for IMAGE in ${IMAGES} ; do

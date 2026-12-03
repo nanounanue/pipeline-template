@@ -1,4 +1,4 @@
-FROM dpa/python:0.1
+FROM dpa/python:0.2
 
 ENV PROJECT_NAME dummy
 
