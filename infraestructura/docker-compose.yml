@@ -2,7 +2,7 @@ version: "3"
 
 services:                                                                               
   luigi-server:                                                                         
-    image: dpa/luigi-server:0.1
+    image: dpa/luigi-server:0.2
     ports:                                                                              
       - "8082:8082"
     networks:
